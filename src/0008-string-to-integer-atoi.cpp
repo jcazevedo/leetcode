@@ -1,6 +1,7 @@
 // 8. String to Integer (atoi)
 // https://leetcode.com/problems/string-to-integer-atoi/
 
+#include <cstdint>
 #include <string>
 
 using namespace std;
